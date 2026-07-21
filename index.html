@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>renovia — El mercado de activos hoteleros</title>
+  <meta name="description" content="renovia construye el primer mercado de activos hoteleros en Latinoamérica. Hoy operamos como brokerage asistido en Ciudad de México: cada renovación libera activos con años de vida útil, y les damos una segunda vida." />
+  <meta name="theme-color" content="#0A0E14" />
+  <meta property="og:title" content="renovia — El mercado de activos hoteleros" />
+  <meta property="og:description" content="Cada renovación hotelera libera activos con años de vida útil por delante. Construimos el mercado donde encontrarán una segunda vida." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340..600;1,9..144,380..520&family=Geist+Mono:wght@400;500&family=Inter:wght@400;450;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <!-- ============================ NAV ============================ -->
+  <header class="nav" id="top" data-nav>
+    <div class="nav-inner shell">
+      <a class="brand" href="#top" aria-label="renovia — inicio">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M8 22C8 22 12.5 22 16 16C19.5 10 24 10 24 10" fill="none" stroke="url(#brandVia)" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="8" cy="22" r="2.6" fill="none" stroke="var(--via-cool)" stroke-width="1.8"/>
+          <circle cx="24" cy="10" r="2.8" fill="var(--accent)"/>
+          <defs>
+            <linearGradient id="brandVia" x1="7" y1="22" x2="25" y2="10" gradientUnits="userSpaceOnUse">
+              <stop stop-color="var(--via-cool)"/>
+              <stop offset="1" stop-color="var(--accent)"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-name">renovia</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#marketplace" data-es="Marketplace" data-en="Marketplace">Marketplace</a>
+        <a href="#proceso" data-es="Cómo funciona" data-en="How it works">Cómo funciona</a>
+        <a href="#fundador" data-es="Fundador" data-en="Founder">Fundador</a>
+        <a href="#vision" data-es="Visión" data-en="Vision">Visión</a>
+        <a href="#por-que-ahora" data-es="Por qué ahora" data-en="Why now">Por qué ahora</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="#contacto" data-es="Agendar llamada" data-en="Book a call">Agendar llamada</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#marketplace" data-es="Marketplace" data-en="Marketplace">Marketplace</a>
+      <a href="#proceso" data-es="Cómo funciona" data-en="How it works">Cómo funciona</a>
+      <a href="#fundador" data-es="Fundador" data-en="Founder">Fundador</a>
+      <a href="#vision" data-es="Visión" data-en="Vision">Visión</a>
+      <a href="#por-que-ahora" data-es="Por qué ahora" data-en="Why now">Por qué ahora</a>
+      <a class="btn btn-primary" href="#contacto" data-es="Agendar llamada" data-en="Book a call">Agendar llamada</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================ HERO ============================ -->
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="pill" data-reveal>
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span data-es="En construcción. Hoy operamos como brokerage asistido en Ciudad de México." data-en="Under construction. Today we operate as an assisted brokerage in Mexico City.">En construcción. Hoy operamos como brokerage asistido en Ciudad de México.</span>
+        </p>
+
+        <h1 class="hero-title" id="hero-title" data-reveal>
+          <span data-es="Los hoteles nunca tuvieron" data-en="Hotels never had anywhere">Los hoteles nunca tuvieron</span>
+          <em data-es="dónde vender sus activos." data-en="to sell their assets.">dónde vender sus activos.</em>
+        </h1>
+
+        <p class="hero-sub" data-reveal data-es="Cada renovación inmoviliza capital en una bodega: mobiliario y equipamiento con años de vida útil que dejan de producir y empiezan a costar. Construimos el mercado donde ese capital se recupera." data-en="Every renovation locks up capital in a warehouse: furniture and equipment with years of useful life that stop producing and start costing. We're building the market where that capital comes back.">Cada renovación inmoviliza capital en una bodega: mobiliario y equipamiento con años de vida útil que dejan de producir y empiezan a costar. Construimos el mercado donde ese capital se recupera.</p>
+
+        <div class="hero-cta" data-reveal>
+          <a class="btn btn-primary" href="#contacto" data-es="Agendar llamada" data-en="Book a call">Agendar llamada</a>
+          <a class="btn btn-ghost" href="#proceso" data-es="Explorar cómo funciona" data-en="Explore how it works">Explorar cómo funciona</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal aria-hidden="true">
+        <!-- La vía: hotels (origin, cool) → renovia (hub) → second-life spaces (destination, warm) -->
+        <svg class="via" viewBox="0 0 620 560" role="img" fill="none" xmlns="http://www.w3.org/2000/svg" data-via>
+          <defs>
+            <linearGradient id="viaGrad" x1="70" y1="280" x2="560" y2="280" gradientUnits="userSpaceOnUse">
+              <stop stop-color="var(--via-cool)"/>
+              <stop offset="0.5" stop-color="#9C97A6"/>
+              <stop offset="1" stop-color="var(--accent)"/>
+            </linearGradient>
+            <radialGradient id="hubGlow" cx="0.5" cy="0.5" r="0.5">
+              <stop stop-color="var(--accent)" stop-opacity="0.25"/>
+              <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- routes: origin(left) -> hub(center) -> destination(right) -->
+          <g class="via-routes" stroke="url(#viaGrad)" stroke-width="1.4" opacity="0.55">
+            <path class="via-path" id="viaA" d="M92 140 C 230 160, 250 280, 310 280 C 370 280, 390 130, 528 118" />
+            <path class="via-path" id="viaB" d="M92 280 C 220 280, 250 280, 310 280 C 370 280, 400 280, 528 280" />
+            <path class="via-path" id="viaC" d="M92 420 C 230 400, 250 280, 310 280 C 370 280, 390 430, 528 442" />
+          </g>
+
+          <!-- hub glow -->
+          <circle cx="310" cy="280" r="120" fill="url(#hubGlow)"/>
+
+          <!-- origin nodes (dormant, cool) -->
+          <g class="via-origin">
+            <circle cx="92" cy="140" r="6" fill="none" stroke="var(--via-cool)" stroke-width="1.6"/>
+            <circle cx="92" cy="280" r="6" fill="none" stroke="var(--via-cool)" stroke-width="1.6"/>
+            <circle cx="92" cy="420" r="6" fill="none" stroke="var(--via-cool)" stroke-width="1.6"/>
+          </g>
+
+          <!-- destination nodes (recovered, warm) -->
+          <g class="via-dest">
+            <circle cx="528" cy="118" r="6.5" fill="var(--accent)"/>
+            <circle cx="528" cy="280" r="6.5" fill="var(--accent)"/>
+            <circle cx="528" cy="442" r="6.5" fill="var(--accent)"/>
+          </g>
+
+          <!-- renovia hub -->
+          <g class="via-hub">
+            <circle cx="310" cy="280" r="15" fill="var(--ink)" stroke="var(--line-2)" stroke-width="1"/>
+            <circle cx="310" cy="280" r="4.5" fill="var(--text)"/>
+          </g>
+
+          <!-- traveling assets (populated by JS along the paths) -->
+          <g class="via-assets"></g>
+
+          <!-- micro labels -->
+          <text class="via-label" x="92" y="118" text-anchor="middle">bodega</text>
+          <text class="via-label" x="310" y="252" text-anchor="middle">renovia</text>
+          <text class="via-label via-label--warm" x="528" y="470" text-anchor="middle">segunda vida</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============================ MARKETPLACE PREVIEW ============================ -->
+    <section class="section market" id="marketplace" aria-labelledby="market-title">
+      <div class="shell">
+        <div class="market-head" data-reveal>
+          <div class="market-head-copy">
+            <p class="eyebrow" data-es="El marketplace" data-en="The marketplace">El marketplace</p>
+            <h2 class="section-title" id="market-title" data-es="Esto es lo que estamos construyendo." data-en="This is what we're building.">Esto es lo que estamos construyendo.</h2>
+          </div>
+          <p class="pill pill--inline market-status" data-reveal>
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span data-es="En construcción · brokerage asistido en CDMX" data-en="Under construction · assisted brokerage in Mexico City">En construcción · brokerage asistido en CDMX</span>
+          </p>
+        </div>
+
+        <!-- Conceptual preview. Presentational only: not a working search or store. -->
+        <div class="market-panel" data-reveal role="group" aria-label="Vista previa conceptual del marketplace">
+          <div class="market-toolbar">
+            <div class="market-search" role="presentation">
+              <svg class="market-search-icon" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              <span class="market-search-ph" data-es="¿Qué estás buscando?" data-en="What are you looking for?">¿Qué estás buscando?</span>
+            </div>
+            <div class="market-chips" role="presentation" aria-hidden="true">
+              <span class="chip chip--on">Mobiliario</span>
+              <span class="chip">Restaurante</span>
+              <span class="chip">Habitaciones</span>
+              <span class="chip">Iluminación</span>
+              <span class="chip">Exterior</span>
+              <span class="chip">FF&amp;E</span>
+            </div>
+          </div>
+
+          <ul class="listings" role="list">
+            <!-- 1 -->
+            <li class="listing" data-reveal>
+              <div class="listing-media">
+                <svg class="listing-glyph" viewBox="0 0 40 40" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 9V22M26 9V22"/><path d="M14 12H26M14 16H26"/><path d="M12 22H28"/><path d="M14 22L13 31M26 22L27 31"/>
+                </g></svg>
+                <span class="badge badge--verified" data-es="Vendedor verificado" data-en="Verified seller"><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5L6.5 11.5L12.5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-es="Vendedor verificado" data-en="Verified seller">Vendedor verificado</span></span>
+              </div>
+              <div class="listing-body">
+                <p class="listing-origin" data-es="Hotel 5 estrellas · Polanco, CDMX" data-en="5-star hotel · Polanco, Mexico City">Hotel 5 estrellas · Polanco, CDMX</p>
+                <h3 class="listing-item" data-es="120 sillas de banquete" data-en="120 banquet chairs">120 sillas de banquete</h3>
+                <p class="listing-meta"><span data-es="Excelente estado" data-en="Excellent condition">Excelente estado</span> · <span data-es="Lote completo" data-en="Full lot">Lote completo</span></p>
+              </div>
+            </li>
+
+            <!-- 2 -->
+            <li class="listing" data-reveal>
+              <div class="listing-media">
+                <svg class="listing-glyph" viewBox="0 0 40 40" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="20" cy="20" r="8"/><circle cx="20" cy="20" r="3.2"/><path d="M8 11V29"/><path d="M32 11V17.5A2 2 0 0 1 28 17.5V11"/><path d="M30 17.5V29"/>
+                </g></svg>
+                <span class="badge badge--verified" data-es="Vendedor verificado" data-en="Verified seller"><svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5L6.5 11.5L12.5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-es="Vendedor verificado" data-en="Verified seller">Vendedor verificado</span></span>
+              </div>
+              <div class="listing-body">
+                <p class="listing-origin" data-es="Hotel boutique · Oaxaca centro" data-en="Boutique hotel · Oaxaca centro">Hotel boutique · Oaxaca centro</p>
+                <h3 class="listing-item" data-es="Mobiliario de restaurante" data-en="Restaurant furniture">Mobiliario de restaurante</h3>
+                <p class="listing-meta"><span data-es="65 piezas" data-en="65 pieces">65 piezas</span> · <span data-es="Buen estado" data-en="Good condition">Buen estado</span></p>
+              </div>
+            </li>
+
+            <!-- 3 -->
+            <li class="listing" data-reveal>
+              <div class="listing-media">
+                <svg class="listing-glyph" viewBox="0 0 40 40" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 28V16A3 3 0 0 1 12 13H28A3 3 0 0 1 31 16V28"/><path d="M7 28H33"/><path d="M10 28V31M30 28V31"/>
+                </g></svg>
+                <span class="badge badge--soon" data-es="Próximamente" data-en="Coming soon"><span class="badge-dot" aria-hidden="true"></span><span data-es="Próximamente" data-en="Coming soon">Próximamente</span></span>
+              </div>
+              <div class="listing-body">
+                <p class="listing-origin" data-es="Cadena internacional · Santa Fe, CDMX" data-en="International chain · Santa Fe, Mexico City">Cadena internacional · Santa Fe, CDMX</p>
+                <h3 class="listing-item" data-es="Cabeceras king" data-en="King headboards">Cabeceras king</h3>
+                <p class="listing-meta"><span data-es="85 unidades" data-en="85 units">85 unidades</span> · <span data-es="Excelente estado" data-en="Excellent condition">Excelente estado</span></p>
+              </div>
+            </li>
+
+            <!-- 4 -->
+            <li class="listing" data-reveal>
+              <div class="listing-media">
+                <svg class="listing-glyph" viewBox="0 0 40 40" aria-hidden="true"><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 7V12"/><path d="M13 22L15.5 13H24.5L27 22Z"/><path d="M13 22H27"/><path d="M17 22A3 3 0 0 0 23 22"/>
+                </g></svg>
+                <span class="badge badge--live" data-es="Disponible" data-en="Available"><span class="badge-dot" aria-hidden="true"></span><span data-es="Disponible" data-en="Available">Disponible</span></span>
+              </div>
+              <div class="listing-body">
+                <p class="listing-origin" data-es="Hotel de negocios · Monterrey" data-en="Business hotel · Monterrey">Hotel de negocios · Monterrey</p>
+                <h3 class="listing-item" data-es="Iluminación decorativa" data-en="Decorative lighting">Iluminación decorativa</h3>
+                <p class="listing-meta"><span data-es="240 piezas" data-en="240 pieces">240 piezas</span> · <span data-es="Buen estado" data-en="Good condition">Buen estado</span></p>
+              </div>
+            </li>
+          </ul>
+
+          <p class="market-note" data-es="Vista previa conceptual del marketplace. Inventario ilustrativo. El origen se muestra por categoría — nunca por nombre de hotel — porque la discreción es parte del trato. Fotografía en preparación." data-en="Conceptual marketplace preview. Illustrative inventory. Origin is shown by category — never by hotel name — because discretion is part of the deal. Photography in preparation.">Vista previa conceptual del marketplace. Inventario ilustrativo. El origen se muestra por categoría — nunca por nombre de hotel — porque la discreción es parte del trato. Fotografía en preparación.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ PROBLEM ============================ -->
+    <section class="section problem" id="problema" aria-labelledby="problema-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-es="El problema" data-en="The problem">El problema</p>
+          <h2 class="section-title" id="problema-title" data-es="Cada renovación convierte capital productivo en costo de bodega." data-en="Every renovation turns productive capital into storage cost.">Cada renovación convierte capital productivo en costo de bodega.</h2>
+          <p class="section-lead" data-es="Los hoteles renuevan en ciclos cortos. El mobiliario que sale conserva vida útil y valor de mercado, pero no existe un canal para realizarlo. El activo deja de producir, empieza a costar renta de bodega y termina depreciado a cero." data-en="Hotels renovate on short cycles. The furniture that comes out still holds useful life and market value, but there's no channel to realize it. The asset stops producing, starts costing storage, and ends up depreciated to zero.">Los hoteles renuevan en ciclos cortos. El mobiliario que sale conserva vida útil y valor de mercado, pero no existe un canal para realizarlo. El activo deja de producir, empieza a costar renta de bodega y termina depreciado a cero.</p>
+        </div>
+
+        <ul class="leak" role="list">
+          <li class="leak-item" data-reveal>
+            <span class="leak-idx">01</span>
+            <p data-es="Los hoteles renuevan en ciclos de aproximadamente dos años." data-en="Hotels renovate on cycles of roughly two years.">Los hoteles renuevan en ciclos de aproximadamente dos años.</p>
+          </li>
+          <li class="leak-item" data-reveal>
+            <span class="leak-idx">02</span>
+            <p data-es="El excedente de FF&E se guarda «para vender después» — y casi nunca se vende." data-en="Surplus FF&E is stored «to sell later» — and almost never sells.">El excedente de FF&amp;E se guarda «para vender después» — y casi nunca se vende.</p>
+          </li>
+          <li class="leak-item" data-reveal>
+            <span class="leak-idx">03</span>
+            <p data-es="El mercado secundario está fragmentado y es informal." data-en="The secondary market is fragmented and informal.">El mercado secundario está fragmentado y es informal.</p>
+          </li>
+          <li class="leak-item" data-reveal>
+            <span class="leak-idx">04</span>
+            <p data-es="No hay transparencia de precios ni contrapartes verificadas." data-en="No price transparency, no verified counterparties.">No hay transparencia de precios ni contrapartes verificadas.</p>
+          </li>
+          <li class="leak-item" data-reveal>
+            <span class="leak-idx">05</span>
+            <p data-es="El almacenamiento tiene un costo real que corre cada mes." data-en="Storage carries a real cost that runs every month.">El almacenamiento tiene un costo real que corre cada mes.</p>
+          </li>
+          <li class="leak-item" data-reveal>
+            <span class="leak-idx">06</span>
+            <p data-es="Capital recuperable termina depreciado a cero." data-en="Recoverable capital ends up depreciated to zero.">Capital recuperable termina depreciado a cero.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================ ATMOSPHERE BAND (full-bleed, editorial) ============================ -->
+    <section class="band" aria-labelledby="band-line">
+      <img class="band-img" src="assets/bodega.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+      <div class="band-scrim" aria-hidden="true"></div>
+      <div class="shell band-inner">
+        <p class="band-eyebrow" data-reveal data-es="En pausa" data-en="Dormant">En pausa</p>
+        <p class="band-line" id="band-line" data-reveal data-es="Años de vida útil, detenidos en una bodega." data-en="Years of useful life, sitting still in a warehouse.">Años de vida útil, detenidos en una bodega.</p>
+        <p class="band-sub" data-reveal data-es="El valor no desaparece. Solo deja de moverse." data-en="The value doesn't disappear. It just stops moving.">El valor no desaparece. Solo deja de moverse.</p>
+      </div>
+      <span class="band-tag" data-es="Imagen ilustrativa" data-en="Illustrative image">Imagen ilustrativa</span>
+    </section>
+
+    <!-- ============================ HOW IT WORKS TODAY ============================ -->
+    <section class="section process" id="proceso" aria-labelledby="proceso-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-es="Cómo funciona hoy" data-en="How it works today">Cómo funciona hoy</p>
+          <h2 class="section-title" id="proceso-title" data-es="Un proceso, operado por personas." data-en="One process, run by people.">Un proceso, operado por personas.</h2>
+          <p class="section-lead" data-es="La plataforma es el plan. Esto es lo que hacemos hoy, de principio a fin, sin software de por medio." data-en="The platform is the plan. This is what we do today, end to end, with no software in between.">La plataforma es el plan. Esto es lo que hacemos hoy, de principio a fin, sin software de por medio.</p>
+        </div>
+
+        <ol class="steps" role="list">
+          <li class="step" data-reveal>
+            <span class="step-num">1</span>
+            <h3 class="step-title" data-es="Evaluamos tu inventario" data-en="We assess your inventory">Evaluamos tu inventario</h3>
+            <p class="step-body" data-es="Visitamos la bodega, fotografiamos y valuamos cada lote." data-en="We visit the warehouse, photograph and appraise each lot.">Visitamos la bodega, fotografiamos y valuamos cada lote.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">2</span>
+            <h3 class="step-title" data-es="Publicamos el lote" data-en="We take the lot to market">Publicamos el lote</h3>
+            <p class="step-body" data-es="Lo llevamos a nuestra red de compradores HORECA verificados." data-en="We bring it to our network of verified HORECA buyers.">Lo llevamos a nuestra red de compradores HORECA verificados.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">3</span>
+            <h3 class="step-title" data-es="Coordinamos la operación" data-en="We coordinate the deal">Coordinamos la operación</h3>
+            <p class="step-body" data-es="Logística, entrega y pago, gestionados de extremo a extremo." data-en="Logistics, delivery and payment, managed end to end.">Logística, entrega y pago, gestionados de extremo a extremo.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">4</span>
+            <h3 class="step-title" data-es="Recuperas capital" data-en="You recover capital">Recuperas capital</h3>
+            <p class="step-body" data-es="Entra efectivo por activos que hoy solo generan costo." data-en="Cash comes in from assets that today only generate cost.">Entra efectivo por activos que hoy solo generan costo.</p>
+          </li>
+        </ol>
+
+        <div class="terms" data-reveal>
+          <div class="terms-row">
+            <span class="terms-key" data-es="Custodia" data-en="Custody">Custodia</span>
+            <p class="terms-val" data-es="Los hoteles nunca envían inventario a renovia. No tomamos posesión: permanece en tu bodega hasta la entrega." data-en="Hotels never ship inventory to renovia. We don't take possession: it stays in your warehouse until delivery.">Los hoteles nunca envían inventario a renovia. No tomamos posesión: permanece en tu bodega hasta la entrega.</p>
+          </div>
+          <div class="terms-row">
+            <span class="terms-key" data-es="Comisión" data-en="Commission">Comisión</span>
+            <p class="terms-val" data-es="Cobramos una comisión únicamente sobre ventas cerradas. Si no vendes, no pagas." data-en="We charge a commission only on closed sales. If you don't sell, you don't pay.">Cobramos una comisión únicamente sobre ventas cerradas. Si no vendes, no pagas.</p>
+          </div>
+          <div class="terms-row">
+            <span class="terms-key" data-es="Discreción" data-en="Discretion">Discreción</span>
+            <p class="terms-val" data-es="Operamos con discreción. Tu marca no queda expuesta en ningún punto de la operación." data-en="We operate discreetly. Your brand is never exposed at any point in the deal.">Operamos con discreción. Tu marca no queda expuesta en ningún punto de la operación.</p>
+          </div>
+        </div>
+
+        <p class="platform-note" data-reveal>
+          <span class="pill pill--inline">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span data-es="En construcción" data-en="Under construction">En construcción</span>
+          </span>
+          <span data-es="La plataforma que describimos es la ruta, no el estado actual. Hoy, cada operación la coordina una persona." data-en="The platform we describe is the roadmap, not the current state. Today, every deal is coordinated by a person.">La plataforma que describimos es la ruta, no el estado actual. Hoy, cada operación la coordina una persona.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================ AUDIENCES ============================ -->
+    <section class="section audiences" id="para-quien" aria-labelledby="para-quien-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-es="Para quién" data-en="Who it's for">Para quién</p>
+          <h2 class="section-title" id="para-quien-title" data-es="Tres lados de una misma operación." data-en="Three sides of the same deal.">Tres lados de una misma operación.</h2>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-reveal>
+            <p class="card-tag" data-es="Hoteles" data-en="Hotels">Hoteles</p>
+            <h3 class="card-title" data-es="Tienes capital inmovilizado." data-en="You have capital locked up.">Tienes capital inmovilizado.</h3>
+            <p class="card-body" data-es="Mobiliario y equipamiento con vida útil y valor de mercado, hoy sin canal para realizarlo. Lo evaluamos, lo colocamos y lo convertimos en efectivo." data-en="Furniture and equipment with useful life and market value, today with no channel to realize it. We assess it, place it and turn it into cash.">Mobiliario y equipamiento con vida útil y valor de mercado, hoy sin canal para realizarlo. Lo evaluamos, lo colocamos y lo convertimos en efectivo.</p>
+            <a class="card-cta" href="#contacto" data-es="Cuánto vale lo que tengo en bodega" data-en="What my warehouse is worth">
+              <span data-es="Cuánto vale lo que tengo en bodega" data-en="What my warehouse is worth">Cuánto vale lo que tengo en bodega</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="card" data-reveal>
+            <p class="card-tag" data-es="Compradores HORECA" data-en="HORECA buyers">Compradores HORECA</p>
+            <h3 class="card-title" data-es="Buscas equipar por menos." data-en="You want to furnish for less.">Buscas equipar por menos.</h3>
+            <p class="card-body" data-es="Restaurantes, cafés, hoteles pequeños y rentas vacacionales. Mobiliario hotelero real, a una fracción del precio de nuevo." data-en="Restaurants, cafés, small hotels and vacation rentals. Real hotel-grade furniture, at a fraction of new.">Restaurantes, cafés, hoteles pequeños y rentas vacacionales. Mobiliario hotelero real, a una fracción del precio de nuevo.</p>
+            <a class="card-cta card-cta--wa" href="https://wa.me/525534001615?text=Hola%2C%20me%20interesa%20el%20inventario%20disponible." target="_blank" rel="noopener noreferrer" data-wa data-es="Ver inventario disponible" data-en="See available inventory">
+              <svg class="wa-mark" width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.24 8.24 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.83 2.42a8.19 8.19 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.28 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+              <span data-es="Ver inventario disponible" data-en="See available inventory">Ver inventario disponible</span>
+            </a>
+          </article>
+
+          <article class="card" data-reveal>
+            <p class="card-tag" data-es="Socios e inversión" data-en="Partners &amp; investors">Socios e inversión</p>
+            <h3 class="card-title" data-es="Ves la infraestructura." data-en="You see the infrastructure.">Ves la infraestructura.</h3>
+            <p class="card-body" data-es="Un mercado grande, fragmentado y sin canal. Estamos construyendo la capa que lo ordena, empezando por CDMX." data-en="A large, fragmented market with no channel. We're building the layer that organizes it, starting in Mexico City.">Un mercado grande, fragmentado y sin canal. Estamos construyendo la capa que lo ordena, empezando por CDMX.</p>
+            <a class="card-cta" href="mailto:adolfo@renovia.mx?subject=renovia%20%E2%80%94%20Hablemos" data-email data-es="Hablemos" data-en="Let's talk">
+              <span data-es="Hablemos" data-en="Let's talk">Hablemos</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ FOUNDER ============================ -->
+    <section class="section founder" id="fundador" aria-labelledby="fundador-title">
+      <div class="shell founder-grid">
+        <figure class="portrait" data-reveal>
+          <div class="portrait-frame" data-portrait>
+            <img class="portrait-img" src="assets/adolfo-hernandez.jpg" alt="Adolfo Hernández, fundador de renovia" width="900" height="1124" loading="lazy" decoding="async" />
+            <div class="portrait-fallback" aria-hidden="true">
+              <span class="portrait-mono">AH</span>
+              <span class="portrait-note">Retrato · assets/adolfo-hernandez</span>
+            </div>
+          </div>
+          <figcaption class="portrait-cap">
+            <span class="portrait-name">Adolfo Hernández</span>
+            <span class="portrait-role" data-es="Fundador" data-en="Founder">Fundador</span>
+            <a class="portrait-li" href="https://www.linkedin.com/in/adolfohernande" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </figcaption>
+        </figure>
+
+        <div class="founder-copy">
+          <p class="eyebrow" data-reveal data-es="Fundador" data-en="Founder">Fundador</p>
+          <h2 class="section-title" id="fundador-title" data-reveal>Adolfo Hernández</h2>
+
+          <p class="founder-p" data-reveal data-es="Adolfo pasó más de una década en executive search. Como fundador de ARROW Executive Search, ha colocado Gerentes Generales, Directores de Operación y líderes comerciales en compañías de toda Latinoamérica, incluyendo el sector hotelero." data-en="Adolfo spent more than a decade in executive search. As founder of ARROW Executive Search, he has placed General Managers, Operations Directors and commercial leaders at companies across Latin America, including the hospitality sector.">Adolfo pasó más de una década en executive search. Como fundador de ARROW Executive Search, ha colocado Gerentes Generales, Directores de Operación y líderes comerciales en compañías de toda Latinoamérica, incluyendo el sector hotelero.</p>
+
+          <p class="founder-p" data-reveal data-es="Reclutando para hoteles escuchó la misma conversación una y otra vez: después de cada renovación quedaban bodegas llenas de mobiliario y equipamiento en buen estado, con valor real y sin manera eficiente de venderse. El problema no era la falta de compradores. Era la falta de un canal." data-en="Recruiting for hotels, he kept hearing the same conversation: after every renovation, warehouses filled with high-quality FF&amp;E that held real value and had no efficient way to be sold. The problem was never a shortage of buyers. It was the absence of a channel.">Reclutando para hoteles escuchó la misma conversación una y otra vez: después de cada renovación quedaban bodegas llenas de mobiliario y equipamiento en buen estado, con valor real y sin manera eficiente de venderse. El problema no era la falta de compradores. Era la falta de un canal.</p>
+
+          <p class="founder-p founder-p--lead" data-reveal data-es="renovia nació de ahí. Y nació con una ventaja poco común: las personas que hoy deciden qué pasa con ese inventario son, en muchos casos, las mismas que Adolfo colocó en sus puestos." data-en="renovia came out of that — with an uncommon advantage: the people who decide what happens to that inventory are, in many cases, the same people Adolfo placed in those roles.">renovia nació de ahí. Y nació con una ventaja poco común: las personas que hoy deciden qué pasa con ese inventario son, en muchos casos, las mismas que Adolfo colocó en sus puestos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ VISION ============================ -->
+    <section class="section vision" id="vision" aria-labelledby="vision-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-es="Visión" data-en="Vision">Visión</p>
+          <h2 class="section-title" id="vision-title" data-es="Un plan, no una promesa." data-en="A plan, not a promise.">Un plan, no una promesa.</h2>
+          <p class="section-lead" data-es="La distancia entre lo que somos hoy y hacia dónde vamos es deliberada. Esa distancia es el trabajo." data-en="The distance between what we are today and where we're going is deliberate. That distance is the work.">La distancia entre lo que somos hoy y hacia dónde vamos es deliberada. Esa distancia es el trabajo.</p>
+        </div>
+
+        <ol class="ladder" role="list">
+          <li class="rung rung--now" data-reveal>
+            <span class="rung-tag" data-es="Hoy" data-en="Today">Hoy</span>
+            <span class="rung-label" data-es="Brokerage asistido" data-en="Assisted brokerage">Brokerage asistido</span>
+          </li>
+          <li class="rung-gap" aria-hidden="true" data-reveal>
+            <span class="rung-gap-note" data-es="la distancia es el plan" data-en="the distance is the plan">la distancia es el plan</span>
+          </li>
+          <li class="rung" data-reveal>
+            <span class="rung-tag" aria-hidden="true"></span>
+            <span class="rung-label" data-es="Marketplace" data-en="Marketplace">Marketplace</span>
+          </li>
+          <li class="rung" data-reveal>
+            <span class="rung-tag" aria-hidden="true"></span>
+            <span class="rung-label" data-es="Inteligencia de activos" data-en="Asset intelligence">Inteligencia de activos</span>
+          </li>
+          <li class="rung" data-reveal>
+            <span class="rung-tag" aria-hidden="true"></span>
+            <span class="rung-label" data-es="Red de activos hoteleros" data-en="Hotel asset network">Red de activos hoteleros</span>
+          </li>
+          <li class="rung rung--end rung--final" data-reveal>
+            <span class="rung-tag" aria-hidden="true"></span>
+            <span class="rung-label" data-es="Infraestructura para activos de hospitalidad" data-en="Infrastructure for hospitality assets">Infraestructura para activos de hospitalidad</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================ WHY NOW ============================ -->
+    <section class="section whynow" id="por-que-ahora" aria-labelledby="whynow-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-es="Por qué ahora" data-en="Why now">Por qué ahora</p>
+          <h2 class="section-title" id="whynow-title" data-es="Las condiciones por fin coinciden." data-en="The conditions finally line up.">Las condiciones por fin coinciden.</h2>
+          <p class="section-lead" data-es="Durante años el problema existió sin una solución posible. Cinco fuerzas cambiaron eso." data-en="For years the problem existed with no viable solution. Five forces changed that.">Durante años el problema existió sin una solución posible. Cinco fuerzas cambiaron eso.</p>
+        </div>
+
+        <ol class="reasons" role="list">
+          <li class="reason" data-reveal>
+            <span class="reason-idx">01</span>
+            <p class="reason-text" data-es="Los hoteles renuevan con mayor frecuencia." data-en="Hotels renovate more frequently.">Los hoteles renuevan con mayor frecuencia.</p>
+          </li>
+          <li class="reason" data-reveal>
+            <span class="reason-idx">02</span>
+            <p class="reason-text" data-es="Los costos de almacenamiento siguen subiendo." data-en="Storage costs keep rising.">Los costos de almacenamiento siguen subiendo.</p>
+          </li>
+          <li class="reason" data-reveal>
+            <span class="reason-idx">03</span>
+            <p class="reason-text" data-es="La hospitalidad enfrenta expectativas crecientes de sostenibilidad." data-en="Hospitality faces growing sustainability expectations.">La hospitalidad enfrenta expectativas crecientes de sostenibilidad.</p>
+          </li>
+          <li class="reason" data-reveal>
+            <span class="reason-idx">04</span>
+            <p class="reason-text" data-es="Los marketplaces digitales ya transformaron industrias comparables." data-en="Digital marketplaces have already transformed comparable industries.">Los marketplaces digitales ya transformaron industrias comparables.</p>
+          </li>
+          <li class="reason reason--key" data-reveal>
+            <span class="reason-idx">05</span>
+            <p class="reason-text" data-es="Los activos hoteleros siguen siendo uno de los pocos mercados secundarios grandes sin infraestructura moderna." data-en="Hotel assets remain one of the few large secondary markets with no modern infrastructure.">Los activos hoteleros siguen siendo uno de los pocos mercados secundarios grandes sin infraestructura moderna.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================ FINAL CTA ============================ -->
+    <section class="section contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="shell contact-grid">
+        <div class="contact-copy" data-reveal>
+          <h2 class="contact-title" id="contacto-title" data-es="¿Cuánto capital hay hoy en tu bodega?" data-en="How much capital is sitting in your warehouse?">¿Cuánto capital hay hoy en tu bodega?</h2>
+          <p class="contact-sub" data-es="Quince minutos para responderla. La evaluación no tiene costo: cobramos solo si vendes." data-en="Fifteen minutes to answer it. The assessment is free: we only charge if you sell.">Quince minutos para responderla. La evaluación no tiene costo: cobramos solo si vendes.</p>
+          <p class="contact-alt">
+            <span data-es="¿Prefieres escribir?" data-en="Rather write?">¿Prefieres escribir?</span>
+            <a href="mailto:adolfo@renovia.mx" data-email-inline data-es="Envíanos un correo" data-en="Send us an email">Envíanos un correo</a>
+          </p>
+        </div>
+
+        <form class="contact-form" data-form novalidate data-reveal>
+          <div class="field">
+            <label for="f-name" data-es="Nombre" data-en="Name">Nombre</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="f-company" data-es="Hotel o empresa" data-en="Hotel or company">Hotel o empresa</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" required />
+          </div>
+          <div class="field">
+            <label for="f-role" data-es="Cargo" data-en="Role">Cargo</label>
+            <input id="f-role" name="role" type="text" autocomplete="organization-title" placeholder="" />
+          </div>
+          <div class="field">
+            <label for="f-contact" data-es="Teléfono o correo" data-en="Phone or email">Teléfono o correo</label>
+            <input id="f-contact" name="contact" type="text" autocomplete="email" required />
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" data-es="Agendar llamada" data-en="Book a call">Agendar llamada</button>
+          <p class="form-hint" data-form-hint data-es="Abrimos tu cliente de correo con los datos listos. Sin listas de espera." data-en="We'll open your email client with the details ready. No waitlists.">Abrimos tu cliente de correo con los datos listos. Sin listas de espera.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">renovia</span>
+        <span class="footer-loc" data-es="El mercado de activos hoteleros · Ciudad de México" data-en="The marketplace for hotel assets · Mexico City">El mercado de activos hoteleros · Ciudad de México</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/adolfohernande" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:adolfo@renovia.mx?subject=renovia%20%E2%80%94%20Hablemos" data-email data-es="Correo" data-en="Email">Correo</a>
+        <a href="#contacto" data-es="Agendar" data-en="Book a call">Agendar</a>
+      </div>
+      <p class="footer-legal">© <span data-year>2026</span> renovia · <span data-es="En construcción" data-en="Under construction">En construcción</span></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

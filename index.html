@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>renovia — El mercado de activos hoteleros</title>
   <meta name="description" content="renovia construye el primer mercado de activos hoteleros en Latinoamérica. Hoy operamos como brokerage asistido en Ciudad de México: cada renovación libera activos con años de vida útil, y les damos una segunda vida." />
-  <meta name="theme-color" content="#0A0E14" />
+  <meta name="theme-color" content="#2F5344" />
   <meta property="og:title" content="renovia — El mercado de activos hoteleros" />
   <meta property="og:description" content="Cada renovación hotelera libera activos con años de vida útil por delante. Construimos el mercado donde encontrarán una segunda vida." />
   <meta property="og:type" content="website" />
@@ -13,7 +13,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340..600;1,9..144,380..520&family=Geist+Mono:wght@400;500&family=Inter:wght@400;450;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -73,11 +73,6 @@
     <!-- ============================ HERO ============================ -->
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="pill" data-reveal>
-          <span class="pill-dot" aria-hidden="true"></span>
-          <span data-es="En construcción. Hoy operamos como brokerage asistido en Ciudad de México." data-en="Under construction. Today we operate as an assisted brokerage in Mexico City.">En construcción. Hoy operamos como brokerage asistido en Ciudad de México.</span>
-        </p>
-
         <h1 class="hero-title" id="hero-title" data-reveal>
           <span data-es="Los hoteles nunca tuvieron" data-en="Hotels never had anywhere">Los hoteles nunca tuvieron</span>
           <em data-es="dónde vender sus activos." data-en="to sell their assets.">dónde vender sus activos.</em>
@@ -92,58 +87,55 @@
       </div>
 
       <div class="hero-visual" data-reveal aria-hidden="true">
-        <!-- La vía: hotels (origin, cool) → renovia (hub) → second-life spaces (destination, warm) -->
-        <svg class="via" viewBox="0 0 620 560" role="img" fill="none" xmlns="http://www.w3.org/2000/svg" data-via>
-          <defs>
-            <linearGradient id="viaGrad" x1="70" y1="280" x2="560" y2="280" gradientUnits="userSpaceOnUse">
-              <stop stop-color="var(--via-cool)"/>
-              <stop offset="0.5" stop-color="#9C97A6"/>
-              <stop offset="1" stop-color="var(--accent)"/>
-            </linearGradient>
-            <radialGradient id="hubGlow" cx="0.5" cy="0.5" r="0.5">
-              <stop stop-color="var(--accent)" stop-opacity="0.25"/>
-              <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
-            </radialGradient>
-          </defs>
+        <!-- La vía sobre una bodega real: dormido (Pine) → recuperado (Brass) -->
+        <div class="via-stage">
+          <img class="via-photo" src="assets/bodega-dia.jpg" alt="" aria-hidden="true" loading="eager" decoding="async" />
+          <div class="via-scrim"></div>
+          <svg class="via" viewBox="0 0 620 560" role="img" fill="none" xmlns="http://www.w3.org/2000/svg" data-via>
+            <defs>
+              <linearGradient id="viaGrad" x1="70" y1="280" x2="560" y2="280" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#CBDBD1"/>
+                <stop offset="0.5" stop-color="#D6CDBF"/>
+                <stop offset="1" stop-color="#D9B77E"/>
+              </linearGradient>
+              <radialGradient id="hubGlow" cx="0.5" cy="0.5" r="0.5">
+                <stop stop-color="#D9B77E" stop-opacity="0.38"/>
+                <stop offset="1" stop-color="#D9B77E" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
 
-          <!-- routes: origin(left) -> hub(center) -> destination(right) -->
-          <g class="via-routes" stroke="url(#viaGrad)" stroke-width="1.4" opacity="0.55">
-            <path class="via-path" id="viaA" d="M92 140 C 230 160, 250 280, 310 280 C 370 280, 390 130, 528 118" />
-            <path class="via-path" id="viaB" d="M92 280 C 220 280, 250 280, 310 280 C 370 280, 400 280, 528 280" />
-            <path class="via-path" id="viaC" d="M92 420 C 230 400, 250 280, 310 280 C 370 280, 390 430, 528 442" />
-          </g>
+            <g class="via-routes" stroke="url(#viaGrad)" stroke-width="1.4" opacity="0.75">
+              <path class="via-path" id="viaA" d="M92 140 C 230 160, 250 280, 310 280 C 370 280, 390 130, 528 118" />
+              <path class="via-path" id="viaB" d="M92 280 C 220 280, 250 280, 310 280 C 370 280, 400 280, 528 280" />
+              <path class="via-path" id="viaC" d="M92 420 C 230 400, 250 280, 310 280 C 370 280, 390 430, 528 442" />
+            </g>
 
-          <!-- hub glow -->
-          <circle cx="310" cy="280" r="120" fill="url(#hubGlow)"/>
+            <circle cx="310" cy="280" r="120" fill="url(#hubGlow)"/>
 
-          <!-- origin nodes (dormant, cool) -->
-          <g class="via-origin">
-            <circle cx="92" cy="140" r="6" fill="none" stroke="var(--via-cool)" stroke-width="1.6"/>
-            <circle cx="92" cy="280" r="6" fill="none" stroke="var(--via-cool)" stroke-width="1.6"/>
-            <circle cx="92" cy="420" r="6" fill="none" stroke="var(--via-cool)" stroke-width="1.6"/>
-          </g>
+            <g class="via-origin">
+              <circle cx="92" cy="140" r="6" fill="none" stroke="#CBDBD1" stroke-width="1.6"/>
+              <circle cx="92" cy="280" r="6" fill="none" stroke="#CBDBD1" stroke-width="1.6"/>
+              <circle cx="92" cy="420" r="6" fill="none" stroke="#CBDBD1" stroke-width="1.6"/>
+            </g>
 
-          <!-- destination nodes (recovered, warm) -->
-          <g class="via-dest">
-            <circle cx="528" cy="118" r="6.5" fill="var(--accent)"/>
-            <circle cx="528" cy="280" r="6.5" fill="var(--accent)"/>
-            <circle cx="528" cy="442" r="6.5" fill="var(--accent)"/>
-          </g>
+            <g class="via-dest">
+              <circle cx="528" cy="118" r="6.5" fill="#D9B77E"/>
+              <circle cx="528" cy="280" r="6.5" fill="#D9B77E"/>
+              <circle cx="528" cy="442" r="6.5" fill="#D9B77E"/>
+            </g>
 
-          <!-- renovia hub -->
-          <g class="via-hub">
-            <circle cx="310" cy="280" r="15" fill="var(--ink)" stroke="var(--line-2)" stroke-width="1"/>
-            <circle cx="310" cy="280" r="4.5" fill="var(--text)"/>
-          </g>
+            <g class="via-hub">
+              <circle cx="310" cy="280" r="15" fill="#122320" stroke="rgba(244,238,227,0.38)" stroke-width="1"/>
+              <circle cx="310" cy="280" r="4.5" fill="#F4EEE3"/>
+            </g>
 
-          <!-- traveling assets (populated by JS along the paths) -->
-          <g class="via-assets"></g>
+            <g class="via-assets"></g>
 
-          <!-- micro labels -->
-          <text class="via-label" x="92" y="118" text-anchor="middle">bodega</text>
-          <text class="via-label" x="310" y="252" text-anchor="middle">renovia</text>
-          <text class="via-label via-label--warm" x="528" y="470" text-anchor="middle">segunda vida</text>
-        </svg>
+            <text class="via-label" x="92" y="118" text-anchor="middle">bodega</text>
+            <text class="via-label" x="310" y="252" text-anchor="middle">renovia</text>
+            <text class="via-label via-label--warm" x="528" y="470" text-anchor="middle">segunda vida</text>
+          </svg>
+        </div>
       </div>
     </section>
 
@@ -295,7 +287,6 @@
         <p class="band-line" id="band-line" data-reveal data-es="Años de vida útil, detenidos en una bodega." data-en="Years of useful life, sitting still in a warehouse.">Años de vida útil, detenidos en una bodega.</p>
         <p class="band-sub" data-reveal data-es="El valor no desaparece. Solo deja de moverse." data-en="The value doesn't disappear. It just stops moving.">El valor no desaparece. Solo deja de moverse.</p>
       </div>
-      <span class="band-tag" data-es="Imagen ilustrativa" data-en="Illustrative image">Imagen ilustrativa</span>
     </section>
 
     <!-- ============================ HOW IT WORKS TODAY ============================ -->
@@ -352,6 +343,54 @@
           </span>
           <span data-es="La plataforma que describimos es la ruta, no el estado actual. Hoy, cada operación la coordina una persona." data-en="The platform we describe is the roadmap, not the current state. Today, every deal is coordinated by a person.">La plataforma que describimos es la ruta, no el estado actual. Hoy, cada operación la coordina una persona.</span>
         </p>
+      </div>
+    </section>
+
+    <!-- ============================ OPERACIÓN (imágenes) ============================ -->
+    <section class="section operacion" id="operacion" aria-labelledby="operacion-title">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-es="La operación" data-en="Operations">La operación</p>
+          <h2 class="section-title" id="operacion-title" data-es="Trabajo real, no una promesa de software." data-en="Real work, not a software promise.">Trabajo real, no una promesa de software.</h2>
+          <p class="section-lead" data-es="Detrás de cada lote hay una operación física: catalogar pieza por pieza, coordinar la logística y mover el inventario hacia su segunda vida." data-en="Behind every lot there's a physical operation: cataloging piece by piece, coordinating logistics, and moving inventory toward its second life.">Detrás de cada lote hay una operación física: catalogar pieza por pieza, coordinar la logística y mover el inventario hacia su segunda vida.</p>
+        </div>
+
+        <div class="opgrid">
+          <figure class="opshot" data-reveal>
+            <div class="opshot-media">
+              <img src="assets/catalogacion.jpg" alt="Catalogación de una silla con app de inventario en tablet" loading="lazy" decoding="async" />
+              <span class="opshot-step" data-es="01 · Catálogo" data-en="01 · Catalog">01 · Catálogo</span>
+            </div>
+            <figcaption class="opshot-body">
+              <h3 class="opshot-title" data-es="Cada pieza, valuada" data-en="Every piece, appraised">Cada pieza, valuada</h3>
+              <p class="opshot-note" data-es="Fotografiamos y registramos cada activo con su estado y su valor de mercado." data-en="We photograph and log each asset with its condition and market value.">Fotografiamos y registramos cada activo con su estado y su valor de mercado.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="opshot" data-reveal>
+            <div class="opshot-media">
+              <img src="assets/anden.jpg" alt="Montacargas cargando mobiliario en un camión en el andén" loading="lazy" decoding="async" />
+              <span class="opshot-step" data-es="02 · Logística" data-en="02 · Logistics">02 · Logística</span>
+            </div>
+            <figcaption class="opshot-body">
+              <h3 class="opshot-title" data-es="Recogida y entrega" data-en="Pickup and delivery">Recogida y entrega</h3>
+              <p class="opshot-note" data-es="Coordinamos carga, transporte y entrega de extremo a extremo, sin que muevas un dedo." data-en="We coordinate loading, transport and delivery end to end, hands-off for you.">Coordinamos carga, transporte y entrega de extremo a extremo, sin que muevas un dedo.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="opshot" data-reveal>
+            <div class="opshot-media">
+              <img src="assets/bodega-aerea.jpg" alt="Vista aérea de una bodega llena de mobiliario hotelero" loading="lazy" decoding="async" />
+              <span class="opshot-step" data-es="03 · Escala" data-en="03 · Scale">03 · Escala</span>
+            </div>
+            <figcaption class="opshot-body">
+              <h3 class="opshot-title" data-es="Inventario que espera" data-en="Inventory in waiting">Inventario que espera</h3>
+              <p class="opshot-note" data-es="Miles de piezas en buen estado, listas para una segunda vida en otro espacio." data-en="Thousands of pieces in good condition, ready for a second life somewhere else.">Miles de piezas en buen estado, listas para una segunda vida en otro espacio.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <span class="band-tag" style="position:static;display:block;margin-top:18px;color:var(--text-muted)" data-es="Imágenes ilustrativas de operaciones de bodega" data-en="Illustrative images of warehouse operations">Imágenes ilustrativas de operaciones de bodega</span>
       </div>
     </section>
 

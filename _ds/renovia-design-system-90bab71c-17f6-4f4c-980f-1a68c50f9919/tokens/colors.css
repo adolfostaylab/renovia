@@ -1,0 +1,75 @@
+/* ============================================================
+   RENOVIA — COLOR TOKENS
+   Palette drawn from the brand imagery: warm cream & sand
+   neutrals, deep-wood browns, a confident evergreen ("Pine")
+   primary, and a warm brass accent (the lobby luggage cart).
+   Evergreen = trust / operations. Brass = premium hospitality.
+   ============================================================ */
+:root {
+  /* --- Base neutrals: warm, paper-like (not pure grey) --- */
+  --sand-50:  #FAF7F1;   /* app background, lightest */
+  --sand-100: #F4EEE3;   /* cards on tint, warm surface */
+  --sand-200: #E9E0D1;   /* hairline / subtle fill */
+  --sand-300: #D8CBB6;   /* borders, dividers */
+  --sand-400: #B9A88C;   /* muted / disabled text on light */
+  --sand-500: #94856C;   /* secondary text warm */
+
+  /* --- Ink: warm near-blacks for text --- */
+  --ink-900: #1C1A16;    /* primary text, warm charcoal */
+  --ink-700: #34302A;    /* strong text */
+  --ink-500: #57514794;  /* not used raw; see semantic */
+  --ink-600: #5A5245;    /* body-secondary */
+
+  /* --- Pine (primary / brand green) --- */
+  --pine-50:  #EAF0EC;
+  --pine-100: #CBDBD1;
+  --pine-300: #6E9280;
+  --pine-500: #2F5344;   /* PRIMARY brand green */
+  --pine-600: #244034;   /* hover / pressed */
+  --pine-700: #1A2F27;   /* deepest, section backgrounds */
+
+  /* --- Brass (accent) --- */
+  --brass-100: #F3E7D0;
+  --brass-300: #D9B77E;
+  --brass-500: #B5843E;  /* ACCENT — CTAs on dark, highlights */
+  --brass-600: #97692C;  /* hover */
+
+  /* --- Semantic status --- */
+  --success-500: #3F7A54;
+  --success-100: #DDEBE0;
+  --warning-500: #B5843E; /* shares brass family */
+  --warning-100: #F5E9D4;
+  --danger-500:  #A63D2F;
+  --danger-100:  #F3DED9;
+  --info-500:    #3B5A6B;
+  --info-100:    #DCE7EC;
+
+  /* ================= SEMANTIC ALIASES ================= */
+  --surface-page:      var(--sand-50);
+  --surface-card:      #FFFFFF;
+  --surface-sunken:    var(--sand-100);
+  --surface-tint:      var(--pine-50);
+  --surface-inverse:   var(--pine-700);
+
+  --text-primary:      var(--ink-900);
+  --text-secondary:    var(--ink-600);
+  --text-muted:        var(--sand-500);
+  --text-onDark:       var(--sand-50);
+  --text-onDark-muted: #B7C4BC;
+  --text-brand:        var(--pine-500);
+  --text-accent:       var(--brass-600);
+
+  --border-subtle:     var(--sand-200);
+  --border-default:    var(--sand-300);
+  --border-strong:     var(--sand-400);
+  --border-brand:      var(--pine-500);
+
+  --brand-primary:     var(--pine-500);
+  --brand-primary-hover: var(--pine-600);
+  --brand-accent:      var(--brass-500);
+  --brand-accent-hover: var(--brass-600);
+
+  --focus-ring:        color-mix(in oklab, var(--pine-500) 45%, transparent);
+  --link:              var(--pine-600);
+  --link-hover:        var(--brass-600);
+}

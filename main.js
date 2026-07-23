@@ -210,8 +210,8 @@
       Math.round(lerp(c1[1], c2[1], t)) + "," +
       Math.round(lerp(c1[2], c2[2], t)) + ")";
   }
-  var COOL = [110, 155, 201];   // --via-cool  #6E9BC9
-  var WARM = [241, 177, 130];   // --accent-2  #F1B182
+  var COOL = [203, 219, 209];   // pine-100 #CBDBD1 — dormant, over dark
+  var WARM = [217, 183, 126];   // brass-300 #D9B77E — recovered
 
   function initVia() {
     var svg = $("[data-via]");

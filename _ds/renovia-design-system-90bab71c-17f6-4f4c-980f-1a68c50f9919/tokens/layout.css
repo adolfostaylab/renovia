@@ -1,0 +1,47 @@
+/* ============================================================
+   RENOVIA — SPACING, RADIUS, SHADOW, LAYOUT TOKENS
+   4px base grid. Radii kept restrained/architectural.
+   Shadows are warm & soft (never bluish).
+   ============================================================ */
+:root {
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Corner radii — architectural, restrained */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* Warm shadows (brown-tinted, not grey/blue) */
+  --shadow-xs: 0 1px 2px rgba(40, 32, 20, 0.06);
+  --shadow-sm: 0 1px 3px rgba(40, 32, 20, 0.08), 0 1px 2px rgba(40, 32, 20, 0.05);
+  --shadow-md: 0 4px 12px rgba(40, 32, 20, 0.09), 0 2px 4px rgba(40, 32, 20, 0.06);
+  --shadow-lg: 0 12px 32px rgba(40, 32, 20, 0.12), 0 4px 8px rgba(40, 32, 20, 0.06);
+  --shadow-xl: 0 24px 60px rgba(28, 26, 22, 0.18);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1); /* @kind other */
+  --ease-in-out: cubic-bezier(0.65, 0.05, 0.36, 1); /* @kind other */
+  --dur-fast: 120ms; /* @kind other */
+  --dur-base: 200ms; /* @kind other */
+  --dur-slow: 320ms; /* @kind other */
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-wide: 1400px;
+  --sidebar-w: 248px;
+}
